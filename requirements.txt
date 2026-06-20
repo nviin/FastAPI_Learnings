@@ -1,0 +1,11 @@
+# Core Web Framework
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+
+# Database Connection & ORM
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+
+# Security & Utilities (Optional but highly recommended)
+python-multipart>=0.0.9
